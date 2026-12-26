@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Imperium Nutrition — Open-Source AI Food Scanning Research</title>
+  <meta name="description" content="Verified comparison of open-source AI food scanning, camera meal analysis, nutrition-label OCR, and fast-logging stacks for Imperium.">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230b1016'/%3E%3Ccircle cx='16' cy='16' r='8' fill='none' stroke='%23a3e635' stroke-width='2.4'/%3E%3Cpath d='M16 10v12M11 16h10' stroke='%2322c55e' stroke-width='2.2' stroke-linecap='round'/%3E%3C/svg%3E">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="topbar">
+    <div class="wrap topbar-inner">
+      <a class="brand" href="#top">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span>
+          <strong>IMPERIUM</strong>
+          <em>Nutrition Research</em>
+        </span>
+      </a>
+      <nav class="jump" aria-label="Section navigation">
+        <a href="#findings">Findings</a>
+        <a href="#pipeline">Pipeline</a>
+        <a href="#packs">Paths</a>
+        <a href="#tables">Tables</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#sources">Sources</a>
+        <a href="#credits">Licenses</a>
+        <a href="https://github.com/AliNikkhah2001/IMPERIUM-Gym">Gym sister</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top">
+      <div class="wrap hero-grid">
+        <div>
+          <p class="eyebrow">Verified 25 December 2026 · GitHub API snapshot</p>
+          <h1>Open-source research for Imperium nutrition and AI food scanning.</h1>
+          <p class="lede">Camera meal analysis, nutrition-label OCR, barcode logging, and local food databases — with licenses, two-stage vision design, and the iOS Safari barcode gap.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#tables">Compare repositories</a>
+            <a class="btn btn-ghost" href="https://github.com/AliNikkhah2001/IMPERIUM-Nutrition">View on GitHub</a>
+            <a class="btn btn-ghost" href="https://github.com/AliNikkhah2001/IMPERIUM-Gym">IMPERIUM-Gym</a>
+            <a class="btn btn-ghost" href="RESEARCH.md">Full markdown report</a>
+          </div>
+        </div>
+        <aside class="hero-panel" aria-label="Research snapshot">
+          <img src="assets/screenshots/openplate-scan-mobile-light.webp" alt="openplate Scan plate photo flow">
+          <p>Best permissive starter: <a href="https://github.com/LowCarbCheck/openplate">LowCarbCheck/openplate</a> · MIT · React Router + Vite PWA</p>
+        </aside>
+      </div>
+      <div class="wrap stats" id="stats"></div>
+    </section>
+
+    <section class="section" id="findings">
+      <div class="wrap">
+        <header class="section-head">
+          <p class="eyebrow">Key findings &amp; license traps</p>
+          <h2>Six discoveries that change what Imperium can ship.</h2>
+        </header>
+        <div class="finding-grid" id="findings-grid"></div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="pipeline">
+      <div class="wrap">
+        <header class="section-head">
+          <p class="eyebrow">Two-stage AI photo pipeline</p>
+          <h2>Let the model name food. Let the catalogue own calories.</h2>
+          <p class="section-note">Documented by openNutrition, echoed by Kateki, and reinforced by Nut AI’s gram ladder. Borrow the design; do not copy AGPL or GPL app code.</p>
+        </header>
+        <ol class="pipeline" id="pipeline-steps"></ol>
+        <div class="split">
+          <div>
+            <h3>Ollama models named in the research</h3>
+            <div class="table-wrap">
+              <table>
+                <thead>
+                  <tr><th>Model</th><th>Named by</th><th>Notes</th></tr>
+                </thead>
+                <tbody id="model-rows"></tbody>
+              </table>
+            </div>
+          </div>
+          <div class="note-card">
+            <h3>Persian and Iranian food notes</h3>
+            <p id="persian-note"></p>
+          </div>
+        </div>
+        <div class="note-card accuracy">
+          <h3>Accuracy order, most reliable to least</h3>
+          <ol id="accuracy-list"></ol>
+          <p id="bench-note" class="section-note"></p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="packs">
+      <div class="wrap">
+        <header class="section-head">
+          <p class="eyebrow">Recommended paths</p>
+          <h2>Two honest paths: assemble Imperium, or self-host a ready app.</h2>
+        </header>
+        <div class="pack-grid" id="pack-grid"></div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="tables">
+      <div class="wrap">
+        <header class="section-head">
+          <p class="eyebrow">Interactive comparison tables</p>
+          <h2>Search and filter apps, vision repos, and fast-logging libraries.</h2>
+        </header>
+        <div class="toolbar">
+          <label class="search">
+            <span class="sr-only">Search repositories</span>
+            <input id="repo-search" type="search" placeholder="Search repo, license, stack, or note…" autocomplete="off">
+          </label>
+          <div class="chips" id="filter-chips" role="group" aria-label="Capability filters"></div>
+          <p class="result-count" id="result-count" aria-live="polite"></p>
+        </div>
+        <div id="tables-root"></div>
+      </div>
+    </section>
+
+    <section class="section" id="gallery">
+      <div class="wrap">
+        <header class="section-head">
+          <p class="eyebrow">Visual screenshot gallery</p>
+          <h2>14 curated previews. Click any card to zoom.</h2>
+          <p class="section-note">openNutrition screenshots are AGPL-3.0 UI previews. openplate and fud-ai are MIT. Click a card for caption, license, and GitHub link.</p>
+        </header>
+        <div class="tabs" id="gallery-tabs" role="tablist" aria-label="Gallery apps"></div>
+        <div class="gallery-grid" id="gallery-grid"></div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="sources">
+      <div class="wrap">
+        <header class="section-head">
+          <p class="eyebrow">All researched repositories</p>
+          <h2>Every source, grouped by category.</h2>
+        </header>
+        <div class="source-grid" id="source-grid"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer" id="credits">
+    <div class="wrap">
+      <header class="section-head">
+        <p class="eyebrow">License &amp; attribution</p>
+        <h2>Credit every source. Keep non-reusable code out of Imperium.</h2>
+      </header>
+      <ul class="credit-list" id="credit-list"></ul>
+      <p class="fineprint">This site is a research index. It redistributes only the 14 preview screenshots attached to this repository. Facts, URLs, licenses, and star counts are taken from <a href="RESEARCH.md">RESEARCH.md</a>, verified through the live GitHub API on 25 December 2026. Sister portal: <a href="https://alinikkhah2001.github.io/IMPERIUM-Gym/">IMPERIUM-Gym</a>.</p>
+    </div>
+  </footer>
+
+  <div class="lightbox" id="lightbox" hidden>
+    <div class="lightbox-backdrop" data-close-lightbox></div>
+    <div class="lightbox-dialog" role="dialog" aria-modal="true" aria-labelledby="lightbox-title">
+      <button class="lightbox-close" type="button" data-close-lightbox aria-label="Close preview">×</button>
+      <button class="lightbox-nav prev" type="button" id="lightbox-prev" aria-label="Previous image">‹</button>
+      <figure>
+        <img id="lightbox-image" alt="" src="assets/screenshots/openplate-scan-mobile-light.webp">
+        <figcaption>
+          <h3 id="lightbox-title"></h3>
+          <p id="lightbox-caption"></p>
+          <p class="lightbox-meta">
+            <span id="lightbox-license"></span>
+            <a id="lightbox-source" href="#" target="_blank" rel="noopener noreferrer"></a>
+          </p>
+        </figcaption>
+      </figure>
+      <button class="lightbox-nav next" type="button" id="lightbox-next" aria-label="Next image">›</button>
+    </div>
+  </div>
+
+  <script src="data/repos.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
